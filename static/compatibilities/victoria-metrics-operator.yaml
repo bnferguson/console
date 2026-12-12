@@ -4,6 +4,13 @@ helm_repository_url: https://victoriametrics.github.io/helm-charts
 readme_url: https://github.com/VictoriaMetrics/operator/blob/master/README.md
 icon: https://dashboard.snapcraft.io/site_media/appmedia/2020/11/output-onlinepngtools.png
 versions:
+- version: 0.76.0
+  kube: ['1.37', '1.36', '1.35']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 0.69.0
+  images: ['victoriametrics/operator:v0.76.0']
 - version: 0.75.0
   kube: ['1.37', '1.36', '1.35']
   requirements: []
@@ -1333,7 +1340,7 @@ versions:
   chart_version: 0.27.1
   images: ['victoriametrics/operator:v0.38.0']
 - version: 0.37.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1353,7 +1360,7 @@ versions:
   chart_version: 0.26.0
   images: ['victoriametrics/operator:v0.37.0']
 - version: 0.36.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1378,7 +1385,7 @@ versions:
   chart_version: 0.25.0
   images: ['victoriametrics/operator:v0.36.0']
 - version: 0.35.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1394,7 +1401,7 @@ versions:
   chart_version: 0.24.0
   images: ['victoriametrics/operator:v0.35.0']
 - version: 0.34.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1413,7 +1420,7 @@ versions:
   chart_version: 0.23.0
   images: ['victoriametrics/operator:v0.34.0']
 - version: 0.33.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1431,7 +1438,7 @@ versions:
   chart_version: 0.21.0
   images: ['victoriametrics/operator:v0.33.0']
 - version: 0.32.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1449,7 +1456,7 @@ versions:
   chart_version: 0.20.0
   images: ['victoriametrics/operator:v0.32.0']
 - version: 0.31.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1465,7 +1472,7 @@ versions:
   chart_version: 0.19.0
   images: ['victoriametrics/operator:v0.31.0']
 - version: 0.30.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1484,7 +1491,7 @@ versions:
   chart_version: 0.17.0
   images: ['victoriametrics/operator:v0.30.0']
 - version: 0.29.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1503,7 +1510,7 @@ versions:
   chart_version: 0.15.0
   images: ['victoriametrics/operator:v0.29.0']
 - version: 0.28.3
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1519,7 +1526,7 @@ versions:
   chart_version: 0.14.0
   images: ['victoriametrics/operator:v0.28.3']
 - version: 0.27.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1536,7 +1543,7 @@ versions:
   chart_version: 0.12.0
   images: ['victoriametrics/operator:v0.27.0']
 - version: 0.26.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1562,7 +1569,7 @@ versions:
   chart_version: 0.11.1
   images: ['victoriametrics/operator:v0.26.0']
 - version: 0.25.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1583,7 +1590,7 @@ versions:
   chart_version: 0.10.0
   images: ['victoriametrics/operator:v0.25.0']
 - version: 0.24.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1605,7 +1612,7 @@ versions:
   chart_version: 0.9.0
   images: ['victoriametrics/operator:v0.24.0']
 - version: 0.23.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1621,7 +1628,7 @@ versions:
   chart_version: 0.7.1
   images: ['victoriametrics/operator:v0.23.0']
 - version: 0.22.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1638,7 +1645,7 @@ versions:
   chart_version: 0.6.0
   images: ['victoriametrics/operator:v0.22.0']
 - version: 0.21.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1662,7 +1669,7 @@ versions:
   chart_version: 0.5.1
   images: ['victoriametrics/operator:v0.21.0']
 - version: 0.20.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1681,7 +1688,7 @@ versions:
   chart_version: 0.4.0
   images: ['victoriametrics/operator:v0.20.0']
 - version: 0.19.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1699,7 +1706,7 @@ versions:
   chart_version: 0.3.0
   images: ['victoriametrics/operator:v0.19.0']
 - version: 0.18.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1734,7 +1741,7 @@ versions:
   chart_version: 0.2.0
   images: ['victoriametrics/operator:v0.18.0']
 - version: 0.17.1
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1751,7 +1758,7 @@ versions:
   chart_version: 0.1.18
   images: ['victoriametrics/operator:v0.17.1']
 - version: 0.16.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1767,7 +1774,7 @@ versions:
   chart_version: 0.1.17
   images: ['victoriametrics/operator:v0.16.0']
 - version: 0.15.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1783,7 +1790,7 @@ versions:
   chart_version: 0.1.14
   images: ['victoriametrics/operator:v0.15.0']
 - version: 0.14.2
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1795,7 +1802,7 @@ versions:
   chart_version: 0.1.13
   images: ['victoriametrics/operator:v0.14.2']
 - version: 0.13.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1807,7 +1814,7 @@ versions:
   chart_version: 0.1.12
   images: ['victoriametrics/operator:v0.13.0']
 - version: 0.12.2
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1820,7 +1827,7 @@ versions:
   chart_version: 0.1.10
   images: ['victoriametrics/operator:v0.12.2']
 - version: 0.11.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1837,7 +1844,7 @@ versions:
   chart_version: 0.1.9
   images: ['victoriametrics/operator:v0.11.0']
 - version: 0.9.1
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1854,7 +1861,7 @@ versions:
   chart_version: 0.1.8
   images: ['victoriametrics/operator:v0.9.1']
 - version: 0.8.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1872,7 +1879,7 @@ versions:
   chart_version: 0.1.7
   images: ['victoriametrics/operator:v0.8.0']
 - version: 0.7.3
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1884,7 +1891,7 @@ versions:
   chart_version: 0.1.5
   images: ['victoriametrics/operator:v0.7.3']
 - version: 0.6.1
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1896,7 +1903,7 @@ versions:
   chart_version: 0.1.4
   images: ['victoriametrics/operator:v0.6.1']
 - version: 0.2.1
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary: null
