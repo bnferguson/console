@@ -3,6 +3,14 @@ git_url: https://github.com/longhorn/longhorn
 release_url: https://github.com/longhorn/longhorn/releases/tag/v{vsn}
 helm_repository_url: https://charts.longhorn.io
 versions:
+- version: 1.13.1
+  kube: ['1.36', '1.35', '1.34']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.13.1
+  images: ['docker.io/longhornio/longhorn-manager:v1.13.1', 'docker.io/longhornio/longhorn-share-manager:v1.13.1',
+    'docker.io/longhornio/longhorn-ui:v1.13.1']
 - version: 1.13.0
   kube: ['1.36', '1.35', '1.34']
   requirements: []
