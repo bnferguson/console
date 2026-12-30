@@ -4,6 +4,15 @@ helm_repository_url: https://helm.cilium.io/
 helm_values: debug.verbose=flow
 eolApiSlug: cilium
 versions:
+- version: 1.20.6
+  kube: ['1.38', '1.37', '1.36']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.20.6
+  images: ['quay.io/cilium/cilium-envoy:v1.39.6-1797429936-be3ad306cce229ce1db92133f22896ce20ebaae8@sha256:1e8c95f83ea8b4837790e8277d0cacf585e8dfca29bcb0807967bc1a2c6e8411',
+    'quay.io/cilium/cilium:v1.20.6@sha256:1c74d06a0214bb81b427a4b1f975834664348aad8519b0a1b070b90a0db6fee7',
+    'quay.io/cilium/operator-generic:v1.20.6@sha256:f921e4fa5085f5b9f4d58778e41abe523c67ddc06903968c28554506fb37ad6c']
 - version: 1.20.2
   kube: ['1.37', '1.36', '1.35']
   requirements: []
@@ -71,6 +80,15 @@ versions:
   images: ['quay.io/cilium/cilium-envoy:v1.37.5-1782911245-7cffc778c923f68a77954a53b1a98d6b5353f004@sha256:583057dd4f7d54cd41efff3c413aa0b148ac201f522e2c3336851fa89c78b039',
     'quay.io/cilium/cilium:v1.20.0@sha256:383968cd5e8873f7976fa76aa6196045643558f4cc9518a207b9335cb24a0e93',
     'quay.io/cilium/operator-generic:v1.20.0@sha256:80744a8cc7c91c2f9e6347629406844eb35d79b30a732c6d41c15b17232a74f3']
+- version: 1.19.12
+  kube: ['1.38', '1.37', '1.36']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.19.12
+  images: ['quay.io/cilium/cilium-envoy:v1.39.6-1797429936-be3ad306cce229ce1db92133f22896ce20ebaae8@sha256:1e8c95f83ea8b4837790e8277d0cacf585e8dfca29bcb0807967bc1a2c6e8411',
+    'quay.io/cilium/cilium:v1.19.12@sha256:399b1b1ce05dd902d6aca409b8eba2d146498d7017963ff7b256f4d33f52687a',
+    'quay.io/cilium/operator-generic:v1.19.12@sha256:2f8022870a042862f734ee604242fc57356fac84dfbe3a1f0753f30330460e7a']
 - version: 1.19.8
   kube: ['1.37', '1.36', '1.35']
   requirements: []
@@ -202,6 +220,15 @@ versions:
   images: ['quay.io/cilium/cilium-envoy:v1.35.9-1768828720-c6e4827ebca9c47af2a3a6540c563c30947bae29@sha256:696582a3391ce05a62edb4140e6a99f774351f363f5b5d7f1581f3a244430249',
     'quay.io/cilium/cilium:v1.19.0@sha256:be9f8571c2e114b3e12e41f785f2356ade703b2eac936aa878805565f0468c60',
     'quay.io/cilium/operator-generic:v1.19.0@sha256:5b04006015e5800307dc6314676edc4c0bb7ac2fc7848be2b94b43bb030ab648']
+- version: 1.18.18
+  kube: ['1.38', '1.37', '1.36']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.18.18
+  images: ['quay.io/cilium/cilium-envoy:v1.39.6-1797429936-be3ad306cce229ce1db92133f22896ce20ebaae8@sha256:1e8c95f83ea8b4837790e8277d0cacf585e8dfca29bcb0807967bc1a2c6e8411',
+    'quay.io/cilium/cilium:v1.18.18@sha256:aa948c0bdc6f48fa5ac0abe0746604a33a20b58659239539a5aa809a8af16254',
+    'quay.io/cilium/operator-generic:v1.18.18@sha256:4006c75fb741a7c3eff30dbca4c43b6a09e16e6934116361207825edc68f447b']
 - version: 1.18.14
   kube: ['1.37', '1.36', '1.35']
   requirements: []
@@ -1094,67 +1121,8 @@ versions:
   images: ['quay.io/cilium/cilium:v1.14.6@sha256:37a49f1abb333279a9b802ee8a21c61cde9dd9138b5ac55f77bdfca733ba852a',
     'quay.io/cilium/operator-generic:v1.14.6@sha256:2f0bf8fb8362c7379f3bf95036b90ad5b67378ed05cd8eb0410c1afc13423848']
   eolAt: '2025-02-04'
-- version: 1.14.3
-  kube: ['1.28', '1.27', '1.26']
-  requirements: []
-  incompatibilities: []
-  summary:
-    helm_changes: "## Helm / values changes to be aware of (1.14.0 \u2192 1.14.3)\n\
-      \nEven though 1.14.3 is a patch release, you\u2019re upgrading **from 1.14.0**,\
-      \ so you must account for 1.14.0\u2019s chart/values behavior changes.\n\n-\
-      \ **IPsec upgrade warning (1.14.0):** *Do not upgrade to 1.14.0 if using IPsec.*\
-      \ Since you\u2019re already on 1.14.0, the practical takeaway is: **treat 1.14.3\
-      \ as an IPsec stability/security patch** and validate IPsec carefully during\
-      \ rollout.\n\n- **CNI config file management changed (1.14.0):**\n  - Cilium\
-      \ now **manages the CNI configuration file** and by default **overwrites changes**.\n\
-      \  - Set **`cni.exclusive=false`** if you need Cilium **not** to overwrite the\
-      \ CNI conf (for CNI chaining scenarios / other plugins modifying the conf).\n\
-      \  - If you want to chain Cilium with another CNI, use **`cni.chainingTarget`**.\n\
-      \n- **kube-proxy replacement value format change (1.14.x):**\n  - There were\
-      \ changes around `kubeProxyReplacement`/`--kube-proxy-replacement` being represented/handled\
-      \ as **string/boolean** in chart logic. Re-check your current values and ensure\
-      \ you\u2019re using the supported format for your chart version (typically `\"\
-      strict\"|\"partial\"|\"disabled\"` historically, moving toward boolean in some\
-      \ paths).\n\n- **SPIRE mutual auth default changed (1.14.x):**\n  - Default\
-      \ Helm value **`authentication.mutual.spire.install.enabled`** changed to **`true`**.\n\
-      \  - If you do *not* want SPIRE installed/managed by the chart, explicitly set\
-      \ it to `false`.\n\n- **Tunnel / routing mode Helm rendering fix (1.14.3):**\n\
-      \  - 1.14.3 includes a fix: **chart now derives `routing-mode` and `tunnel-protocol`\
-      \ based on `.Values.tunnel` and `.Values.routingMode`**.\n  - Action: **review\
-      \ your `tunnel`, `routingMode`, and `tunnelProtocol` values** for consistency;\
-      \ after upgrade the rendered agent flags may change if you were relying on older/incorrect\
-      \ rendering.\n\n- **New/adjustable option (daemon value) mentioned in 1.14.3\
-      \ notes:**\n  - `conntrackGCMaxInterval` introduced to cap conntrack GC interval\
-      \ (helps ToFQDN CIDR identity cleanup latency). Decide if you need to set this\
-      \ explicitly.\n"
-    chart_updates: ['Chart behavior around CNI config management and chaining is significant
-        in the 1.14 line: Cilium overwrites the CNI conf by default unless `cni.exclusive=false`,
-        and chaining is configured via `cni.chainingTarget`.', 1.14.3 includes a Helm-related
-        fix that changes how `routing-mode` and `tunnel-protocol` are computed from
-        `tunnel` and `routingMode` values; verify rendered manifests/agent flags match
-        your intended datapath mode., 'Defaults changed in the 1.14 line for SPIRE
-        installation: `authentication.mutual.spire.install.enabled` now defaults to
-        true; explicitly opt out if undesired.']
-    features: [Security hardening in 1.14.3 includes dependency bumps to address HTTP/2
-        Stream Cancellation/rapid reset class issues (CVE-2023-44487 via Envoy advisory)
-        and Go/grpc vulnerabilities., 'Large policy-scale improvements in 1.14.3 reduce
-        Cilium initialization time dramatically in clusters with many NetworkPolicies/CiliumNetworkPolicies,
-        and reduce overhead by making full policy map sync periodic.', 'Operational
-        tunable added: `conntrackGCMaxInterval` lets you cap conntrack GC interval
-        to avoid very long delays in releasing ToFQDN-derived CIDR identities.']
-    breaking_changes: ['Potential behavior change from Helm rendering fix in 1.14.3:
-        if your deployment had inconsistent `tunnel`/`routingMode`/`tunnelProtocol`
-        values, the upgraded chart may now render different `--routing-mode` / `--tunnel-protocol`
-        flags than before.', '1.14 line change: Cilium manages and overwrites the
-        CNI config by default; if you rely on other tooling/plugins to modify the
-        CNI config, you must set `cni.exclusive=false` and/or configure `cni.chainingTarget`
-        to avoid disruption.']
-  chart_version: 1.14.3
-  images: ['quay.io/cilium/cilium:v1.14.3@sha256:e5ca22526e01469f8d10c14e2339a82a13ad70d9a359b879024715540eef4ace',
-    'quay.io/cilium/operator-generic:v1.14.3@sha256:c9613277b72103ed36e9c0d16b9a17cafd507461d59340e432e3e9c23468b5e2']
-  eolAt: '2025-02-04'
 - version: 1.14.0
-  kube: ['1.27', '1.26', '1.25']
+  kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
   summary:
@@ -1279,22 +1247,14 @@ versions:
   images: ['quay.io/cilium/cilium:v1.13.11@sha256:3b117c7a6be212e2723813b44b909c757b76943cb0e9fdd0ec2aa4475bfcadb5',
     'quay.io/cilium/operator-generic:v1.13.11@sha256:730e2209b8777f1525186c602f77d5f22259ec4f1f6a2e923f4c03809ab7b0b1']
   eolAt: '2024-07-24'
-- version: 1.13.8
+- version: 1.13.2
   kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
-  summary:
-    helm_changes: ''
-    chart_updates: []
-    features: [1.13.8 is a security-focused bugfix release that addresses the HTTP/2
-        Rapid Reset / Stream Cancellation attack (CVE-2023-44487) via updated Envoy
-        and Go/x/net dependencies., Security and dependency updates include bumping
-        gRPC to 1.56.3 and updating Azure SDK components used by the vendor/azure
-        integration.]
-    breaking_changes: []
-  chart_version: 1.13.8
-  images: ['quay.io/cilium/cilium:v1.13.8@sha256:774f0f11e171a96b59158884e0151eb522a2cf3fe23a7af7a140ae31ac30271b',
-    'quay.io/cilium/operator-generic:v1.13.8@sha256:324d17fa59f9a5fa5f957f088567cb66f15d8771880f6ced755e79e8e4b085fd']
+  summary: null
+  chart_version: 1.13.2
+  images: ['quay.io/cilium/cilium:v1.13.2@sha256:85708b11d45647c35b9288e0de0706d24a5ce8a378166cadc700f756cc1a38d6',
+    'quay.io/cilium/operator-generic:v1.13.2@sha256:a1982c0a22297aaac3563e428c330e17668305a41865a842dec53d241c5490ab']
   eolAt: '2024-07-24'
 - version: 1.13.0
   kube: ['1.27', '1.26', '1.25']
@@ -1373,22 +1333,14 @@ versions:
   chart_version: 1.12.18
   images: ['quay.io/cilium/cilium:v1.12.18@sha256:71218d52b2b9a63525e31e9be716810605696cbc02008e658953212f638d6b6b',
     'quay.io/cilium/operator-generic:v1.12.18@sha256:ac9b8a95d6faddacc1bca4145562c5143543dfbbc41b244383b52b8be83238ab']
-- version: 1.12.15
+- version: 1.12.9
   kube: ['1.28', '1.27', '1.26']
   requirements: []
   incompatibilities: []
-  summary:
-    helm_changes: ''
-    chart_updates: []
-    features: ['Security hardening update: includes fixes for the HTTP/2 Stream Cancellation
-        Attack (CVE-2023-44487) via updated Envoy and Go/x-net/grpc dependencies.',
-      'Improved observability/troubleshooting: adds additional datapath drop notifications
-        and fixes trace notification identity reporting for certain hairpinned reply
-        traffic.']
-    breaking_changes: []
-  chart_version: 1.12.15
-  images: ['quay.io/cilium/cilium:v1.12.15@sha256:24c4c9d756b2467ec20475309b68d640cdf91aa0008e136a826197590f028cca',
-    'quay.io/cilium/operator-generic:v1.12.15@sha256:ef8acf5b11f033032b55e2ece07179d925bfcb6f0cb501a898fdc031bad900ea']
+  summary: null
+  chart_version: 1.12.9
+  images: ['quay.io/cilium/cilium:v1.12.9@sha256:677e7a906506b8a13fecb6f0f783ed647b36036786c8c640ff98e25ec2f2ab1f',
+    'quay.io/cilium/operator-generic:v1.12.9@sha256:cc8d7b222f63812c691a685b32fedab8a805d243da720653cdc2ff0c4a562673']
 - version: 1.12.5
   kube: ['1.27', '1.26', '1.25']
   requirements: []
@@ -1464,6 +1416,14 @@ versions:
   chart_version: 1.12.0
   images: ['quay.io/cilium/cilium:v1.12.0@sha256:079baa4fa1b9fe638f96084f4e0297c84dd4fb215d29d2321dcbe54273f63ade',
     'quay.io/cilium/operator-generic:v1.12.0@sha256:bb2a42eda766e5d4a87ee8a5433f089db81b72dd04acf6b59fcbb445a95f9410']
+- version: 1.11.16
+  kube: ['1.28', '1.27', '1.26']
+  requirements: []
+  incompatibilities: []
+  summary: null
+  chart_version: 1.11.16
+  images: ['quay.io/cilium/cilium:v1.11.16@sha256:d2f2632c997a027ee4e540432edb4d8594e78e33315427e7ec3c06b473ec1e4e',
+    'quay.io/cilium/operator-generic:v1.11.16@sha256:ea3fbe5ab65efc41228d716a64804b6fca9e2299835c3d39ae1cb248c1594c55']
 - version: 1.11.13
   kube: ['1.27', '1.26', '1.25']
   requirements: []
